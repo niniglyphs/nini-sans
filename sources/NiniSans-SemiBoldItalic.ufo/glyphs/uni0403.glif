@@ -7,19 +7,7 @@
   <anchor x="93" y="0" name="cedilla"/>
   <anchor x="95" y="0" name="ogonek"/>
   <outline>
-    <contour>
-      <point x="179" y="704" type="line"/>
-      <point x="42" y="0" type="line"/>
-      <point x="144" y="0" type="line"/>
-      <point x="262" y="607" type="line"/>
-      <point x="601" y="607" type="line"/>
-      <point x="620" y="704" type="line"/>
-    </contour>
-    <contour>
-      <point x="422" y="886" type="line"/>
-      <point x="317" y="761" type="line"/>
-      <point x="423" y="761" type="line"/>
-      <point x="529" y="886" type="line"/>
-    </contour>
+    <component base="uni0413"/>
+    <component base="acutecomb.case" xOffset="591"/>
   </outline>
 </glyph>

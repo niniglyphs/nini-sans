@@ -1,4 +1,4 @@
-# gftools builder recipe: `gftools builder sources/config.yaml` builds fonts/ttf and fonts/webfonts from these UFOs.
+# gftools builder recipe: `gftools builder sources/config.yaml` builds fonts/ttf and fonts/webfonts from these UFOs, as released.
 sources:
   - NiniSans-Thin.ufo
   - NiniSans-Light.ufo
@@ -11,7 +11,194 @@ sources:
   - NiniSans-SemiBoldItalic.ufo
   - NiniSans-BoldItalic.ufo
 familyName: Nini Sans
-buildVariable: false
-buildOTF: false
-autohintTTF: false
-buildWebfont: false
+recipe:
+  ../fonts/ttf/NiniSans-Thin.ttf:
+    - source: NiniSans-Thin.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-Thin.woff2:
+    - source: ../fonts/ttf/NiniSans-Thin.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-Light.ttf:
+    - source: NiniSans-Light.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-Light.woff2:
+    - source: ../fonts/ttf/NiniSans-Light.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-Regular.ttf:
+    - source: NiniSans-Regular.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-Regular.woff2:
+    - source: ../fonts/ttf/NiniSans-Regular.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-SemiBold.ttf:
+    - source: NiniSans-SemiBold.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-SemiBold.woff2:
+    - source: ../fonts/ttf/NiniSans-SemiBold.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-Bold.ttf:
+    - source: NiniSans-Bold.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-Bold.woff2:
+    - source: ../fonts/ttf/NiniSans-Bold.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-ThinItalic.ttf:
+    - source: NiniSans-ThinItalic.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-ThinItalic.woff2:
+    - source: ../fonts/ttf/NiniSans-ThinItalic.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-LightItalic.ttf:
+    - source: NiniSans-LightItalic.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-LightItalic.woff2:
+    - source: ../fonts/ttf/NiniSans-LightItalic.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-Italic.ttf:
+    - source: NiniSans-Italic.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-Italic.woff2:
+    - source: ../fonts/ttf/NiniSans-Italic.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-SemiBoldItalic.ttf:
+    - source: NiniSans-SemiBoldItalic.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-SemiBoldItalic.woff2:
+    - source: ../fonts/ttf/NiniSans-SemiBoldItalic.ttf
+    - operation: compress
+  ../fonts/ttf/NiniSans-BoldItalic.ttf:
+    - source: NiniSans-BoldItalic.ufo
+    - operation: buildTTF
+      args: --filter ...  --filter FlattenComponentsFilter --filter DecomposeTransformedComponentsFilter
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/align.py $in $out
+    - operation: autohint
+      args: --fail-ok
+    - operation: fix
+      args: ''
+    - operation: exec
+      exe: python
+      args: ../scripts/stat.py $in $out
+  ../fonts/webfonts/NiniSans-BoldItalic.woff2:
+    - source: ../fonts/ttf/NiniSans-BoldItalic.ttf
+    - operation: compress

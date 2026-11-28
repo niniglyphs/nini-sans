@@ -7,38 +7,7 @@
   <anchor x="342" y="0" name="cedilla"/>
   <anchor x="393" y="0" name="ogonek"/>
   <outline>
-    <contour>
-      <point x="77" y="253" type="line"/>
-      <point x="77" y="94"/>
-      <point x="184" y="-10"/>
-      <point x="342" y="-10" type="curve" smooth="yes"/>
-      <point x="501" y="-10"/>
-      <point x="607" y="94"/>
-      <point x="607" y="253" type="curve"/>
-      <point x="607" y="619" type="line"/>
-      <point x="660" y="648"/>
-      <point x="692" y="757"/>
-      <point x="692" y="813" type="curve"/>
-      <point x="631" y="813" type="line"/>
-      <point x="631" y="775"/>
-      <point x="627" y="737"/>
-      <point x="607" y="704" type="curve"/>
-      <point x="527" y="704" type="line"/>
-      <point x="527" y="253" type="line"/>
-      <point x="527" y="137"/>
-      <point x="457" y="68"/>
-      <point x="342" y="68" type="curve" smooth="yes"/>
-      <point x="227" y="68"/>
-      <point x="157" y="137"/>
-      <point x="157" y="253" type="curve"/>
-      <point x="157" y="704" type="line"/>
-      <point x="77" y="704" type="line"/>
-    </contour>
-    <contour>
-      <point x="257" y="870" type="line"/>
-      <point x="332" y="755" type="line"/>
-      <point x="427" y="755" type="line"/>
-      <point x="352" y="870" type="line"/>
-    </contour>
+    <component base="Uhorn"/>
+    <component base="gravecomb.case" xOffset="605"/>
   </outline>
 </glyph>

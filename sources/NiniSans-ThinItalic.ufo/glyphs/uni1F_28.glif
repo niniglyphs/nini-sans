@@ -7,35 +7,7 @@
   <anchor x="371" y="0" name="cedilla"/>
   <anchor x="674" y="0" name="ogonek"/>
   <outline>
-    <contour>
-      <point x="58" y="0" type="line"/>
-      <point x="79" y="0" type="line"/>
-      <point x="148" y="358" type="line"/>
-      <point x="732" y="358" type="line"/>
-      <point x="663" y="0" type="line"/>
-      <point x="683" y="0" type="line"/>
-      <point x="820" y="704" type="line"/>
-      <point x="799" y="704" type="line"/>
-      <point x="736" y="378" type="line"/>
-      <point x="152" y="378" type="line"/>
-      <point x="215" y="704" type="line"/>
-      <point x="195" y="704" type="line"/>
-    </contour>
-    <contour>
-      <point x="105" y="720" type="curve"/>
-      <point x="85" y="720" type="line"/>
-      <point x="94" y="702"/>
-      <point x="102" y="685"/>
-      <point x="102" y="665" type="curve" smooth="yes"/>
-      <point x="102" y="638"/>
-      <point x="78" y="614"/>
-      <point x="61" y="595" type="curve"/>
-      <point x="81" y="595" type="line"/>
-      <point x="98" y="614"/>
-      <point x="122" y="638"/>
-      <point x="122" y="665" type="curve" smooth="yes"/>
-      <point x="122" y="685"/>
-      <point x="114" y="702"/>
-    </contour>
+    <component base="Eta" xOffset="40"/>
+    <component base="psilicomb" xOffset="277" yOffset="13"/>
   </outline>
 </glyph>
